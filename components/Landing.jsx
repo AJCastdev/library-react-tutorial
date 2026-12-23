@@ -12,7 +12,7 @@ const Landing = () => {
             <h2>
               Find your dream book with <span className="purple">Library</span>
             </h2>
-            <Link to="#features" className="btn">
+            <Link to="/books" className="btn">
               Browse Books
             </Link>
           </div>
